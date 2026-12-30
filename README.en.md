@@ -1,25 +1,38 @@
-<p align="center"><a href="README.md">简体中文</a> &nbsp; · &nbsp; <strong>English</strong> &nbsp; · &nbsp; <a href="https://github.com/zhouizhong999-spec/Jikimao-Downloads/releases/download/v0.4.3/Jikimao-0.4.3-windows-x64.zip">Download Windows x64</a></p>
+<p align="center"><a href="README.md">简体中文</a> · <strong>English</strong> · <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.3/Jikimao-0.4.3-windows-x64.zip">Windows x64</a> · <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/tag/v0.4.2-mac-preview.42.1">Mac&nbsp;preview</a></p>
 
 <p align="center"><img src="media/cover-en.webp" width="100%" alt="Jikimao, a real-time 3D cursor. Three illustrated looks by JoZzh."></p>
 
-<h1 align="center">Jikimao · A real-time 3D cursor for Windows</h1>
+<h1 align="center">Jikimao · Real-time 3D&nbsp;cursor</h1>
 
-<p align="center">Move a note and she hangs on. Scroll a page and she tumbles.<br>Leave the mouse still for a few seconds and she curls up beside the pointer.</p>
+<p align="center">Drag a note and she hangs on. Scroll and she rolls.<br>Pause for a moment and she curls up by your pointer.</p>
 
 <p align="center">
-  <a href="https://github.com/zhouizhong999-spec/Jikimao-Downloads/releases/download/v0.4.3/Jikimao-0.4.3-windows-x64.zip"><img src="media/download-en.png" width="312" alt="Download Jikimao 0.4.3 for Windows x64 · 17.7 MiB ZIP"></a><br>
-  <a href="https://github.com/zhouizhong999-spec/Jikimao-Downloads/releases">All versions</a> &nbsp; · &nbsp; <a href="https://github.com/zhouizhong999-spec/Jikimao-Downloads/releases/download/v0.4.3/SHA256SUMS.txt">SHA-256</a> &nbsp; · &nbsp; <a href="https://github.com/zhouizhong999-spec/Jikimao-Downloads/issues">Report an issue</a>
+  <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.3/Jikimao-0.4.3-windows-x64.zip"><img src="media/download-en.png" width="312" alt="Download Jikimao 0.4.3 for Windows x64 · 17.7 MiB ZIP"></a>
+  <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.2-mac-preview.42.1/Jikimao-macOS-universal.zip"><img src="media/mac-preview-en.png" width="312" alt="Download Jikimao 0.4.2 Mac preview · Universal for macOS 14 or later · 13.3 MiB ZIP"></a><br>
+  <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases">All releases</a> · <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.3/SHA256SUMS.txt">Windows SHA-256</a> · <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.2-mac-preview.42.1/SHA256SUMS-macOS.txt">Mac SHA-256</a> · <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/issues">Issues</a>
 </p>
 
-## Get started
+<p align="center"><strong>Mac preview requires macOS 14 or later</strong><br>Untested on Mac hardware. macOS may block this unnotarized build. Updates are manual.<br><a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/tag/v0.4.2-mac-preview.42.1">Read the Mac preview limitations and setup guide</a></p>
 
-1. Download the [Windows x64 ZIP](https://github.com/zhouizhong999-spec/Jikimao-Downloads/releases/download/v0.4.3/Jikimao-0.4.3-windows-x64.zip) and **extract all three files** into a folder you can write to. No GitHub account required.
+## Get started on Windows
+
+1. Download the [Windows x64 ZIP](https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.3/Jikimao-0.4.3-windows-x64.zip) and **extract all three files** into a folder you can write to. No GitHub account required.
 2. Run `Jikimao.exe`. The cat appears beside your pointer. Look for the cat icon in the Windows system tray.
 3. Right-click the icon and choose **Settings…** (外观与互动设置…). Choose **English** at the bottom. Open **Pointer** to adjust size and distance. Changes save automatically. Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>J</kbd> to pause or resume.
 
-> For Windows 10 / 11 x64 with the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) and WebGL 2 graphics support. Only the Windows build is available here.
+> For Windows 10 / 11 x64 with the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) and WebGL 2 graphics support.
 
-## See Jikimao in action
+## Mac preview
+
+**[Download 0.4.2 (build 42.1)](https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.2-mac-preview.42.1/Jikimao-macOS-universal.zip)** · macOS 14 or later · Apple silicon and Intel · [Preview notes](https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/tag/v0.4.2-mac-preview.42.1)
+
+Unzip the original archive in Finder. Move `Jikimao.app` to Applications and open it. Click the cat in the menu bar for settings. Press <kbd>Control</kbd> + <kbd>Option</kbd> + <kbd>Command</kbd> + <kbd>J</kbd> to pause or resume.
+
+- **First launch.** This build was cross-compiled on Windows and has yet to be tested on a Mac. It has only an ad hoc signature, with no Developer ID signature or Apple notarization. If macOS blocks it, keep your security settings in place and wait for a signed release. [Apple’s safety guidance](https://support.apple.com/en-us/102445)
+- **Manual updates.** This preview has no live update feed. Download future builds from [Releases](https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases). Windows automatic updates stay on the stable channel.
+- **Platform differences.** The system pointer stays visible. Some full-screen apps and protected windows may limit the overlay or input. The Windows game compatibility feature is unavailable on Mac.
+
+## See Jikimao in action on Windows
 
 <p align="center"><img src="media/desktop.gif" width="752" alt="Desktop recording of Jikimao holding on to a moving note and rolling as a web page scrolls"></p>
 
@@ -40,10 +53,10 @@
 - **Try a look first.** In Playground, use <kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd> to switch skins, then choose **Apply to desktop** to keep the one you like. The interface supports English and Simplified Chinese.
 - **Need a break?** Pause from the tray, change the shortcut or set Jikimao to start at sign-in under **Interaction**. Optional game compatibility is specific to the Chinese Arknights desktop client. It requests temporary permission and turns off when the game exits.
 
-## Updates and common questions
+## Windows updates and common questions
 
 <details>
-<summary><strong>How do I move from 0.4.2 without losing my settings?</strong></summary>
+<summary><strong>How do I move from 0.4.2 on Windows without losing my settings?</strong></summary>
 
 This first upgrade is manual. Quit from the tray, back up the old folder and replace only `Jikimao.exe`, `JikimaoGameInput.exe` and `WebView2Loader.dll` in that folder. Keep `settings.json` and `WebViewData`. A new folder starts with separate preferences.
 
@@ -61,16 +74,16 @@ Starting with 0.4.3, Jikimao checks GitHub for stable releases on launch and eve
 <details>
 <summary><strong>Which release file should I download?</strong></summary>
 
-Choose [`Jikimao-0.4.3-windows-x64.zip`](https://github.com/zhouizhong999-spec/Jikimao-Downloads/releases/download/v0.4.3/Jikimao-0.4.3-windows-x64.zip). GitHub’s automatic Source code archives contain only documentation and media. The updater uses `latest.json` and `.sig`.
+Choose [`Jikimao-0.4.3-windows-x64.zip`](https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.3/Jikimao-0.4.3-windows-x64.zip). GitHub’s automatic Source code archives contain only documentation and media. The updater uses `latest.json` and `.sig`.
 
-The 0.4.3 executable has no Windows Authenticode signature. Windows may show an unknown publisher warning. Use PowerShell’s `Get-FileHash` to compare the ZIP against [SHA256SUMS.txt](https://github.com/zhouizhong999-spec/Jikimao-Downloads/releases/download/v0.4.3/SHA256SUMS.txt). Do not run a mismatched download. Find component licenses in **Settings → Updates → Third-party notices**.
+The 0.4.3 executable has no Windows Authenticode signature. Windows may show an unknown publisher warning. Use PowerShell’s `Get-FileHash` to compare the ZIP against [SHA256SUMS.txt](https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.3/SHA256SUMS.txt). Do not run a mismatched download. Find component licenses in **Settings → Updates → Third-party notices**.
 
 </details>
 
 <details>
 <summary><strong>Where is the cat? How do I restore my normal pointer?</strong></summary>
 
-Check the hidden tray icons and make sure Jikimao is running and unpaused. If there is no icon, check that the three files are together in an extracted folder and that WebView2 is installed. Right-click the tray icon and choose **Quit Jikimao** to exit. For help, [open an issue](https://github.com/zhouizhong999-spec/Jikimao-Downloads/issues) with your Windows version, Jikimao version and steps to reproduce. Remove personal information from screenshots.
+Check the hidden tray icons and make sure Jikimao is running and unpaused. If there is no icon, check that the three files are together in an extracted folder and that WebView2 is installed. Right-click the tray icon and choose **Quit Jikimao** to exit. For help, [open an issue](https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/issues) with your Windows version, Jikimao version and steps to reproduce. Remove personal information from screenshots.
 
 </details>
 
