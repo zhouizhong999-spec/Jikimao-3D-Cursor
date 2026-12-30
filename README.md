@@ -1,4 +1,4 @@
-<p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a> · <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.3/Jikimao-0.4.3-windows-x64.zip">Windows x64</a></p>
+<p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a> · <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.4/Jikimao-0.4.4-windows-x64.zip">Windows x64</a></p>
 
 <p align="center"><img src="media/cover-zh.webp" width="100%" alt="JoZzh 的极其猫，星夜紫瞳、异色星光与寒梅绯夜三款造型"></p>
 
@@ -7,15 +7,15 @@
 <p align="center">拖动便签，她扒着边缘走。滚动网页，她就翻跟头。<br>鼠标停一会儿，她便在指针旁蜷起尾巴睡着。</p>
 
 <p align="center">
-  <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.3/Jikimao-0.4.3-windows-x64.zip"><img src="media/download-zh.png" width="312" alt="下载极其猫 0.4.3 · Windows x64 便携版 · 17.7 MiB ZIP"></a><br>
-  <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases">全部版本</a> · <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.3/SHA256SUMS.txt">Windows SHA-256</a> · <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/issues">问题反馈</a>
+  <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.4/Jikimao-0.4.4-windows-x64.zip"><img src="media/download-zh.png" width="312" alt="下载极其猫 0.4.4 · Windows x64 便携版 · 21.3 MiB ZIP"></a><br>
+  <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases">全部版本</a> · <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.4/SHA256SUMS.txt">Windows SHA-256</a> · <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/issues">问题反馈</a>
 </p>
 
-<p align="center">Mac 测试版已暂停下载。Windows 稳定版可正常下载和更新。</p>
+<p align="center"><a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/tag/v0.4.4">0.4.4 更新说明</a> · 角色资源已加密，离线也能使用。<br>Mac 测试版已暂停下载。</p>
 
 ## Windows 稳定版 · 第一次使用
 
-1. 下载 [Windows x64 便携包](https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.3/Jikimao-0.4.3-windows-x64.zip)，把 ZIP **完整解压**到可写的独立文件夹。无需登录 GitHub。
+1. 下载 [Windows x64 便携包](https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.4/Jikimao-0.4.4-windows-x64.zip)，把 ZIP **完整解压**到可写的独立文件夹。无需登录 GitHub。
 2. 双击 `Jikimao.exe`。猫咪会出现在鼠标旁，设置入口在任务栏右下角的系统托盘里。
 3. 右键猫咪图标，选 **外观与互动设置…**。在「指针」里调大小和距离，改完自动保存。按 <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>J</kbd> 暂停，再按一次恢复。
 
@@ -44,6 +44,8 @@
 
 ## Windows 更新与常见问题
 
+**已安装 0.4.3**　打开「设置 → 更新」即可升级到 0.4.4。下载完成后，你可以选择立即重启安装或稍后更新。
+
 <details>
 <summary><strong>已经在用 Windows 版 0.4.2，怎样保留原来的设置？</strong></summary>
 
@@ -63,9 +65,9 @@
 <details>
 <summary><strong>下载页有好几个文件，应该选哪一个？</strong></summary>
 
-下载 [`Jikimao-0.4.3-windows-x64.zip`](https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.3/Jikimao-0.4.3-windows-x64.zip)。GitHub 自动生成的 Source code 压缩包只包含本页文档和展示素材。`latest.json` 和 `.sig` 供更新器使用。
+下载 [`Jikimao-0.4.4-windows-x64.zip`](https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.4/Jikimao-0.4.4-windows-x64.zip)。GitHub 自动生成的 Source code 压缩包只包含本页文档和展示素材。`latest.json` 和 `.sig` 供更新器使用。
 
-0.4.3 主程序未做 Windows Authenticode 签名，Windows 可能提示发布者未知。可用 PowerShell 的 `Get-FileHash` 核对下载的 ZIP 与 [校验清单](https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.3/SHA256SUMS.txt)。如不一致，请勿运行。第三方组件许可在「设置 → 更新 → 第三方组件声明」。
+0.4.4 主程序未做 Windows Authenticode 签名，Windows 可能提示发布者未知。可用 PowerShell 的 `Get-FileHash` 核对下载的 ZIP 与 [校验清单](https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.4/SHA256SUMS.txt)。如不一致，请勿运行。第三方组件许可在「设置 → 更新 → 第三方组件声明」。
 
 </details>
 

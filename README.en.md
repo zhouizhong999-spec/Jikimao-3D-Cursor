@@ -1,4 +1,4 @@
-<p align="center"><a href="README.md">简体中文</a> · <strong>English</strong> · <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.3/Jikimao-0.4.3-windows-x64.zip">Windows x64</a></p>
+<p align="center"><a href="README.md">简体中文</a> · <strong>English</strong> · <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.4/Jikimao-0.4.4-windows-x64.zip">Windows x64</a></p>
 
 <p align="center"><img src="media/cover-en.webp" width="100%" alt="Jikimao, a real-time 3D cursor. Three illustrated looks by JoZzh."></p>
 
@@ -7,15 +7,15 @@
 <p align="center">Drag a note and she hangs on. Scroll and she rolls.<br>Pause for a moment and she curls up by your pointer.</p>
 
 <p align="center">
-  <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.3/Jikimao-0.4.3-windows-x64.zip"><img src="media/download-en.png" width="312" alt="Download Jikimao 0.4.3 for Windows x64 · 17.7 MiB ZIP"></a><br>
-  <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases">All releases</a> · <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.3/SHA256SUMS.txt">Windows SHA-256</a> · <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/issues">Issues</a>
+  <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.4/Jikimao-0.4.4-windows-x64.zip"><img src="media/download-en.png" width="312" alt="Download Jikimao 0.4.4 for Windows x64 · 21.3 MiB ZIP"></a><br>
+  <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases">All releases</a> · <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.4/SHA256SUMS.txt">Windows SHA-256</a> · <a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/issues">Issues</a>
 </p>
 
-<p align="center">Mac preview downloads are paused. Windows downloads and automatic updates remain available.</p>
+<p align="center"><a href="https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/tag/v0.4.4">What’s new in 0.4.4</a> · Encrypted assets still work offline.<br>Mac preview downloads are paused.</p>
 
 ## Get started on Windows
 
-1. Download the [Windows x64 ZIP](https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.3/Jikimao-0.4.3-windows-x64.zip) and **extract all three files** into a folder you can write to. No GitHub account required.
+1. Download the [Windows x64 ZIP](https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.4/Jikimao-0.4.4-windows-x64.zip) and **extract all three files** into a folder you can write to. No GitHub account required.
 2. Run `Jikimao.exe`. The cat appears beside your pointer. Look for the cat icon in the Windows system tray.
 3. Right-click the icon and choose **Settings…** (外观与互动设置…). Choose **English** at the bottom. Open **Pointer** to adjust size and distance. Changes save automatically. Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>J</kbd> to pause or resume.
 
@@ -44,6 +44,8 @@
 
 ## Windows updates and common questions
 
+**Already on 0.4.3?** Open **Settings → Updates** to get 0.4.4. Restart when you’re ready to install.
+
 <details>
 <summary><strong>How do I move from 0.4.2 on Windows without losing my settings?</strong></summary>
 
@@ -63,9 +65,9 @@ Starting with 0.4.3, Jikimao checks GitHub for stable releases on launch and eve
 <details>
 <summary><strong>Which release file should I download?</strong></summary>
 
-Choose [`Jikimao-0.4.3-windows-x64.zip`](https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.3/Jikimao-0.4.3-windows-x64.zip). GitHub’s automatic Source code archives contain only documentation and media. The updater uses `latest.json` and `.sig`.
+Choose [`Jikimao-0.4.4-windows-x64.zip`](https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.4/Jikimao-0.4.4-windows-x64.zip). GitHub’s automatic Source code archives contain only documentation and media. The updater uses `latest.json` and `.sig`.
 
-The 0.4.3 executable has no Windows Authenticode signature. Windows may show an unknown publisher warning. Use PowerShell’s `Get-FileHash` to compare the ZIP against [SHA256SUMS.txt](https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.3/SHA256SUMS.txt). Do not run a mismatched download. Find component licenses in **Settings → Updates → Third-party notices**.
+The 0.4.4 executable has no Windows Authenticode signature. Windows may show an unknown publisher warning. Use PowerShell’s `Get-FileHash` to compare the ZIP against [SHA256SUMS.txt](https://github.com/zhouizhong999-spec/Jikimao-3D-Cursor/releases/download/v0.4.4/SHA256SUMS.txt). Do not run a mismatched download. Find component licenses in **Settings → Updates → Third-party notices**.
 
 </details>
 
